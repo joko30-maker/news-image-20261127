@@ -25,10 +25,13 @@ bytes on every run.
 ## The poster
 
 Early edition, compiled Friday morning Jakarta time while the day was still
-young in Europe and the Americas — 13 stories, 6 regions:
+young in Europe and the Americas — 13 stories, 6 regions. The lead is the
+month-end markets story: Asian shares steadied after a bruising month, the
+dollar headed for a third straight monthly gain, and Brent crude held near
+$96 a barrel on supply fears out of the Strait of Hormuz.
 
-- **Lead (Markets):** Asia steadies into month-end as the dollar heads for a
-  third straight monthly gain; Nikkei +0.7%, Brent $96.14.
+- **Markets (lead):** Asia steadies into month-end; Nikkei +0.7%, dollar
+  +1.8% on the month at 103.8, Brent $96.14 and still +3.9% for the week.
 - **Mideast:** Brent hovers near the month's high on Hormuz tanker attacks.
 - **N. America:** Wall Street futures point up into a short Black Friday
   session; 2-year Treasury yield 4.67%.
@@ -40,3 +43,12 @@ young in Europe and the Americas — 13 stories, 6 regions:
 - **Pacific:** New Zealand's coalition falls short in the final election
   count; Flinders Island fire crews check losses at first light.
 - **Sport:** India bowl first as the second Test opens in Christchurch.
+
+## How the stories were verified
+
+Each story was checked in the text of its source article — a dateline, a
+"data showed on Friday", a live score — before it earned a place on the page.
+Feed timestamps and "hours ago" labels were never trusted: roughly thirty
+Thursday-or-older items that surfaced in Friday feeds (a UK train-attack
+verdict, an ECB leadership pick, a Kenya court ruling, a Guinea clean-up
+order announced on Wednesday, among others) were checked and left out.
